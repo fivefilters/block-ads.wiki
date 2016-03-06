@@ -1,6 +1,6 @@
-![An acceptable ad](http://40.media.tumblr.com/3fcec2190553cde039d0b9dc7b0ab9bf/tumblr_o3lz7zNRwQ1riw0kao1_500.png)
+[![An acceptable ad](http://40.media.tumblr.com/3fcec2190553cde039d0b9dc7b0ab9bf/tumblr_o3lz7zNRwQ1riw0kao1_500.png)](http://www.adbusters.org)
 
-Our [Block Ads!](https://blockads.fivefilters.org) site reached the front page of Hacker News on Friday. It sparked a big discussion---[over 120 comments](https://news.ycombinator.com/item?id=11222499)! Thanks everyone who upvoted and gave us feedback about the tool. We've started work on improving it and will post about the changes soon.
+Our [Block Ads!](https://blockads.fivefilters.org) site reached the front page of Hacker News on Friday. It sparked a big discussion&mdash;[over 120 comments](https://news.ycombinator.com/item?id=11222499)! Thanks everyone who upvoted and gave us feedback about the tool. We've started work on improving it and will post about the changes soon.
 
 I want to address some of the feedback we've received, as much of it comes up whenever ad blocking is discussed. Let's start here: 
 
@@ -8,7 +8,7 @@ I want to address some of the feedback we've received, as much of it comes up wh
 
 'Non-invasive advertising' is an oxymoron. Truly non-invasive advertising would be no advertising at all. Why should any of us put up with being advertised to when we have no interest in giving our attention to advertisers? Advertising is not some [noble industry](https://www.youtube.com/watch?v=aMN8REGJXaA) that deserves our attention. If you put advertising on your site, you're selling your audience out to advertisers. Don't expect them to [thank you for it](https://www.youtube.com/watch?v=m5K20-4s2_o) or go out of their way to make sure you make money from it. If ad blocking continues to grow, which we hope it will, other ways of funding will be found.
 
-Some people commented that they don't mind ads, but object to the spying, malware, intrusive stuff that is often hard to control when the site publishing the ads isn't in control of who produces and serves the ads. That's a very good argument in itself for blocking ads. But even if that were dealt with tomorrow---if we got ads that didn't spy on us, didn't introduce malware into our machines, weren't 'obnoxious'---we'd still be blocking them. Why? Because we're not interested in being advertised to. It's that simple.
+Some people commented that they don't mind ads, but object to the spying, malware, intrusive stuff that is often hard to control when the site publishing the ads isn't in control of who produces and serves the ads. That's a very good argument in itself for blocking ads. But even if that were dealt with tomorrow&mdash;if we got ads that didn't spy on us, didn't introduce malware into our machines, weren't 'obnoxious'&mdash;we'd still be blocking them. Why? Because we're not interested in being advertised to. It's that simple.
 
 You might disagree. You might have your own view on what's acceptable. That's fine. But that's how we see it. We have a visceral dislike of advertising. We don't think there's such a thing as a 'good' or even 'acceptable' ad. We think Adblock Plus' [Acceptable Ads Manifesto](https://acceptableads.org/) is a [joke](https://adblockplus.org/forum/viewtopic.php?t=25991). We think when someone installs an ad blocker, by default all ads should be blocked. 
 
@@ -16,24 +16,25 @@ You might disagree. You might have your own view on what's acceptable. That's fi
 
 Many ad blockers are now in bed with the advertising industry. We suggest you stay away from these:
 
-#### Adblock, Adguard, Adblock Plus
+##### Adblock, Adguard, Adblock Plus
 
-These blockers maintain a list of advertisers that they deem to be 'acceptable'. The list of 'acceptable' advertisers is always growing. The user has to opt out of the list to get full ad protection.
+These blockers maintain a list of advertisers that they deem 'acceptable'. The list of 'acceptable' advertisers is always growing. The user has to opt out of the list to get full ad protection.
 
-<blockquote><p>Not all of its 144 million or so users know this, but Adblock Plus comes preloaded with a filter that allows some ads to be shown. That white list is turned on by default when someone installs Adblock Plus, so users must manually opt out if they don't want to see any ads. Those ads that don't get blocked come from companies and organizations that Adblock Plus calls "strategic partners."</p>
----RIP: Adblock Plus: Your shady whitelisting ways mean you're dead to me.</blockquote>
+>Not all of its 144 million or so users know this, but Adblock Plus comes preloaded with a filter that allows some ads to be shown. That white list is turned on by default when someone installs Adblock Plus, so users must manually opt out if they don't want to see any ads. Those ads that don't get blocked come from companies and organizations that Adblock Plus calls "strategic partners." 
+&mdash;[RIP: Adblock Plus: Your shady whitelisting ways mean you're dead to me](http://www.engadget.com/2016/02/12/rip-adblock-plus/).
 
 This, from a company the BBC [describes](http://www.bbc.com/news/business-29322578) as "at the forefront of 'click-bait'" is just one example of what Adblock and Adblock Plus deem 'acceptable':<br />
-![Taboola](http://ichef-1.bbci.co.uk/news/660/media/images/77913000/jpg/_77913500_tab7.jpg)
+[![Taboola](http://ichef-1.bbci.co.uk/news/660/media/images/77913000/jpg/_77913500_tab7.jpg)](https://adblockplus.org/forum/viewtopic.php?t=25991)
 
-#### Ghostery
+##### Ghostery
 
-<blockquote><p>Ghostery blocks marketing companies from gathering website user information, but it makes money from selling page visit, blocking and advertising statistics to corporations globally, including corporations that are actively engaged in collecting user information to target ads and other marketing messages to consumers.</p> ---Wikipedia</blockquote>
+> Ghostery blocks marketing companies from gathering website user information, but it makes money from selling page visit, blocking and advertising statistics to corporations globally, including corporations that are actively engaged in collecting user information to target ads and other marketing messages to consumers.
+&mdash;[Wikipedia](https://en.wikipedia.org/wiki/Ghostery)
 
 On its homepage it proudly boasts that it's "trusted" by companies like Unilever, Nike, Target and Home Depot. I don't know about you, but I don't want my ad/privacy protection coming from an organisation who's proud of its partnerships with corporations I want to be protected from.
 
 ### Use [uBlock Origin](https://github.com/gorhill/uBlock)
 
-<blockquote>Free. Open source. For users by users. No donations sought.</blockquote>
+>Free. Open source. For users by users. No donations sought.
 
 It's a fantastic blocker, not just for ads but for privacy and malware protection too. And unlike Adblock/Adblock Plus, it comes with a filter list that doesn't make allowances for certain ads.
