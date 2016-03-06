@@ -1,5 +1,3 @@
-### There are no acceptable ads
-
 ![An acceptable ad](http://40.media.tumblr.com/3fcec2190553cde039d0b9dc7b0ab9bf/tumblr_o3lz7zNRwQ1riw0kao1_500.png)
 
 Our [Block Ads!](https://blockads.fivefilters.org) site reached the front page of Hacker News on Friday. It sparked a big discussion---[over 120 comments](https://news.ycombinator.com/item?id=11222499)! Thanks everyone who upvoted and gave us feedback about the tool. We've started work on improving it and will post about the changes soon.
