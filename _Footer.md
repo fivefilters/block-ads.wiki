@@ -1,0 +1,1 @@
+[Are you protected against ads?](https://blockads.fivefilters.org)
