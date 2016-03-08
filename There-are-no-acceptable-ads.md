@@ -38,3 +38,5 @@ On its homepage it proudly boasts that it's "trusted" by companies like Unilever
 >Free. Open source. For users by users. No donations sought.
 
 It's a fantastic blocker, not just for ads but for privacy and malware protection too. And unlike Adblock/Adblock Plus, it comes with a filter list that doesn't make allowances for certain ads.
+
+Note: We are not affiliated with uBlock Origin.
