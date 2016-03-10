@@ -31,7 +31,7 @@ This, from a company the BBC [describes](http://www.bbc.com/news/business-293225
 > Ghostery blocks marketing companies from gathering website user information, but it makes money from selling page visit, blocking and advertising statistics to corporations globally, including corporations that are actively engaged in collecting user information to target ads and other marketing messages to consumers.
 &mdash;[Wikipedia](https://en.wikipedia.org/wiki/Ghostery)
 
-On its homepage it proudly boasts that it's "trusted" by companies like Unilever, Nike, Target and Home Depot. I don't know about you, but I don't want my ad/privacy protection coming from an organisation who's proud of its partnerships with corporations I want to be protected from.
+On its homepage it boasts that it's "trusted" by companies like Unilever, Nike, Target and Home Depot. I don't know about you, but I don't want my ad/privacy protection coming from an organisation who's proud of its partnerships with corporations I want to be protected from.
 
 ### Use [uBlock Origin](https://github.com/gorhill/uBlock)
 
@@ -40,3 +40,5 @@ On its homepage it proudly boasts that it's "trusted" by companies like Unilever
 It's a fantastic blocker, not just for ads but for privacy and malware protection too. And unlike Adblock/Adblock Plus, it comes with a filter list that doesn't make allowances for certain ads.
 
 Note: We are not affiliated with uBlock Origin.
+
+*Update 2016-03-09: This post was discussed on [Hacker News](https://news.ycombinator.com/item?id=11233016) and on [Reddit](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/).*
