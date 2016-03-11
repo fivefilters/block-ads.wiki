@@ -10,7 +10,7 @@ I want to address some of the feedback we've received, as much of it comes up wh
 
 Some people commented that they don't mind ads, but object to the spying, malware, intrusive stuff that is often hard to control when the site publishing the ads isn't in control of who produces and serves the ads. That's a very good argument in itself for blocking ads. But even if that were dealt with tomorrow&mdash;if we got ads that didn't spy on us, didn't introduce malware into our machines, weren't 'obnoxious'&mdash;we'd still be blocking them. Why? Because we're not interested in being advertised to. It's that simple.
 
-We have a visceral dislike of advertising. We don't think there's such a thing as a 'good' or even 'acceptable' ad. We think Adblock Plus' [Acceptable Ads Manifesto](https://acceptableads.org/) is a [joke](https://adblockplus.org/forum/viewtopic.php?t=25991). When someone installs an ad blocker, by default all ads should be blocked. 
+We have a visceral dislike of advertising. We don't think there's such a thing as a 'good' or even 'acceptable' ad. We think Adblock Plus' [Acceptable Ads Manifesto](https://acceptableads.org/) is a [joke](https://adblockplus.org/forum/viewtopic.php?t=25991). When someone installs an ad blocker, all ads should be blocked, not some. 
 
 ### The sorry state of ad blockers
 
