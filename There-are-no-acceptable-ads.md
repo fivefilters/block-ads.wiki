@@ -42,3 +42,15 @@ It's a fantastic blocker, not just for ads but for privacy and malware protectio
 Note: We are not affiliated with uBlock Origin.
 
 *Update 2016-03-09: This post was discussed on [Hacker News](https://news.ycombinator.com/item?id=11233016) and on [Reddit](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/).*
+
+---
+
+[This response](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/d0u2q8p) on the Reddit thread puts it rather well:
+
+>> Using ad blocking tools is cutting off a significant proportion of revenue.
+
+>Yea! Victory.
+
+>>Most websites require ad revenue to deliver roi
+
+>Then it sounds like, in the absence of advertisements forcing themselves upon individuals wherever they go on the web, sites would need a different financial model than to resort to aiding in the brainwashing of their visitors with literal corporate propaganda.
