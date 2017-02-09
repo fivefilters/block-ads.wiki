@@ -1,16 +1,16 @@
 [![An acceptable ad](http://40.media.tumblr.com/3fcec2190553cde039d0b9dc7b0ab9bf/tumblr_o3lz7zNRwQ1riw0kao1_500.png)](http://www.adbusters.org)
 
-Our [Block Ads!](https://blockads.fivefilters.org) site reached the front page of Hacker News on Friday. It sparked a big discussion&mdash;[over 120 comments](https://news.ycombinator.com/item?id=11222499)! Thanks everyone who upvoted and gave us feedback about the tool. We've started work on improving it and will post about the changes soon.
-
-I want to address some of the feedback we've received, as much of it comes up whenever ad blocking is discussed. Let's start here: 
+Ad blocking is a controversial topic for many people. When we launched our [Block Ads!](https://blockads.fivefilters.org) site, it sparked a [big discussion](https://news.ycombinator.com/item?id=11222499). We want to address some of the feedback we've received, as much of it comes up whenever ad blocking is discussed. Let's start here:
 
 <blockquote>A big part of the web is paid by ads. Lots of websites rely on (non-invasive) ads to sustain themselves and provide content to anyone for free.</blockquote>
 
-'Non-invasive advertising' is an oxymoron. Truly non-invasive advertising would be no advertising at all. Why should any of us put up with being advertised to when we have no interest in giving our attention to advertisers? Advertising is not some [noble industry](https://vimeo.com/36651896) that deserves our attention. If you put advertising on your site, you're selling your audience out to advertisers. Don't expect them to [thank you for it](https://www.youtube.com/watch?v=m5K20-4s2_o) or go out of their way to make sure you make money from it. If ad blocking continues to grow, which we hope it will, other ways of funding will be found.
+'Non-invasive advertising' is an oxymoron. Truly non-invasive advertising would be no advertising at all. Why should any of us put up with being advertised to when we have no interest in giving our attention to advertisers? Advertising is not some [noble industry](https://vimeo.com/36651896) that deserves our attention. If you put advertising on your site, you're selling your audience out to advertisers. Don't expect them to [thank you for it](https://www.youtube.com/watch?v=m5K20-4s2_o) or go out of their way to make sure you make money from it. 
 
-Some people commented that they don't mind ads, but object to the spying, malware, intrusive stuff that is often hard to control when the site publishing the ads isn't in control of who produces and serves the ads. That's a very good argument in itself for blocking ads. But even if that were dealt with tomorrow&mdash;if we got ads that didn't spy on us, didn't introduce malware into our machines, weren't 'obnoxious'&mdash;we'd still be blocking them. Why? Because we're not interested in being advertised to. It's that simple.
+If ad blocking continues to grow, which we hope it will, other ways of funding will have to be found. But it is not our responsibility to offer up alternatives that please those who are currently all too happy to impose ads on us.
 
-The idea that we have to accept ads as long as they're done 'right' is a strange on. We don't think there's such a thing as a 'good' or even 'acceptable' ad. We think Adblock Plus' [Acceptable Ads Manifesto](https://acceptableads.org/) is a [joke](https://adblockplus.org/forum/viewtopic.php?t=25991). When someone installs an ad blocker, all ads should be blocked, not some. 
+Some people commented that they don't mind ads, but object to the spying, malware, intrusion that is often hard to control when the site publishing the ads isn't in control of who produces and serves the ads. That in itself is a very good argument for blocking ads. But even if that were dealt with tomorrow&mdash;if we got ads that didn't spy on us, didn't introduce malware into our machines, weren't 'obnoxious'&mdash;we'd still be blocking them. Why? Because we're not interested in being advertised to. It's that simple.
+
+The idea that we have to accept ads as long as they're done 'right' is a strange one. We don't think there's such a thing as a 'good' or even 'acceptable' ad. We think Adblock Plus' [Acceptable Ads Manifesto](https://acceptableads.org/) is a [joke](https://adblockplus.org/forum/viewtopic.php?t=25991). When someone installs an ad blocker, all ads should be blocked, not some. 
 
 ### The sorry state of ad blockers
 
@@ -35,13 +35,15 @@ On its homepage it boasts that it's "trusted" by companies like Unilever, Nike, 
 
 ### Use [uBlock Origin](https://github.com/gorhill/uBlock)
 
->Free. Open source. For users by users. No donations sought.
+>Free. Open source. For users by users.
 
 It's a fantastic blocker, not just for ads but for privacy and malware protection too. And unlike Adblock/Adblock Plus, it comes with a filter list that doesn't make allowances for certain ads.
 
+When you use [our site](https://blockads.fivefilters.org) to test your browser for ad blocking, we'll recommend uBlock Origin if it's available for your browser. If it's not, we'll recommend another ad blocker.
+
 Note: We are not affiliated with uBlock Origin.
 
-*Update 2016-03-09: This post was discussed on [Hacker News](https://news.ycombinator.com/item?id=11233016) and on [Reddit](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/).*
+*Update 2016-03-09: This post was discussed on Hacker News in [March 2016](https://news.ycombinator.com/item?id=11233016) and [December 2016](https://news.ycombinator.com/item?id=13154054), and on [Reddit](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/).*
 
 ---
 
