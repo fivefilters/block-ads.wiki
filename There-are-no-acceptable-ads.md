@@ -43,7 +43,7 @@ When you use [our site](https://blockads.fivefilters.org) to test your browser f
 
 Note: We are not affiliated with uBlock Origin.
 
-*Update 2016-03-09: This post was discussed on Hacker News in [March 2016](https://news.ycombinator.com/item?id=11233016) and [December 2016](https://news.ycombinator.com/item?id=13154054), and on [Reddit](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/).*
+*Update: This post was discussed on Hacker News in [March 2016](https://news.ycombinator.com/item?id=11233016) and [December 2016](https://news.ycombinator.com/item?id=13154054), and on [Reddit](https://www.reddit.com/r/Anarchism/comments/49ezwc/there_are_no_acceptable_ads/).*
 
 ---
 
