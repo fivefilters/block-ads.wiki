@@ -23,7 +23,7 @@ These blockers maintain a list of advertisers that they deem 'acceptable'. The l
 >Not all of its 144 million or so users know this, but Adblock Plus comes preloaded with a filter that allows some ads to be shown. That white list is turned on by default when someone installs Adblock Plus, so users must manually opt out if they don't want to see any ads. Those ads that don't get blocked come from companies and organizations that Adblock Plus calls "strategic partners." 
 &mdash;[RIP: Adblock Plus: Your shady whitelisting ways mean you're dead to me](http://www.engadget.com/2016/02/12/rip-adblock-plus/).
 
-This, from a company the BBC [describes](http://www.bbc.com/news/business-29322578) as "at the forefront of 'click-bait'" is just one example of what Adblock and Adblock Plus deem '[acceptable](https://adblockplus.org/forum/viewtopic.php?t=25991)':<br />
+This ad, from a company the BBC [describes](http://www.bbc.com/news/business-29322578) as "at the forefront of 'click-bait'" is just one example of what Adblock and Adblock Plus deem '[acceptable](https://adblockplus.org/forum/viewtopic.php?t=25991)':<br />
 [![Taboola](http://ichef-1.bbci.co.uk/news/660/media/images/77913000/jpg/_77913500_tab7.jpg)](https://adblockplus.org/forum/viewtopic.php?t=25991)
 
 ##### Ghostery
